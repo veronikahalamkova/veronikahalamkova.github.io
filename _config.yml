@@ -1,0 +1,13 @@
+# Old pages: kept in the repository, left out of the published website.
+# To bring one back, delete its line.
+exclude:
+  - blog.html
+  - contact.html
+  - cv.html
+  - portfolio.html
+  - solar.html
+  - timeline.html
+  - who.html
+  - style.css
+  - script.js
+  - images
